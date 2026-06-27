@@ -1,0 +1,2 @@
+word1 
+hello from file1
